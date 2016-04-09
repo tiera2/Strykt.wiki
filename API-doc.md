@@ -65,109 +65,119 @@ http://webserver/api/stryktipset
 Example
 
 
-    [
+    
+
+    {
+        "matches":
         {
-            "MatchNo": 1,
-            "HomeTeam": "Aston Villa",
-            "AwayTeam": "West Ham",
-            "HomeWin": 39,
-            "Draw": 29,
-            "AwayWin": 32
-        },
-        {
-            "MatchNo": 2,
-            "HomeTeam": "Bournemouth",
-            "AwayTeam": "Crystal Palace",
-            "HomeWin": 38,
-            "Draw": 28,
-            "AwayWin": 34
-        },
-        {
-            "MatchNo": 3,
-            "HomeTeam": "Chelsea",
-            "AwayTeam": "Watford",
-            "HomeWin": 61,
-            "Draw": 20,
-            "AwayWin": 19
-        },
-        {
-            "MatchNo": 4,
-            "HomeTeam": "Liverpool",
-            "AwayTeam": "Leicester",
-            "HomeWin": 39,
-            "Draw": 29,
-            "AwayWin": 32
-        },
-        {
-            "MatchNo": 5,
-            "HomeTeam": "Man City",
-            "AwayTeam": "Sunderland",
-            "HomeWin": 73,
-            "Draw": 15,
-            "AwayWin": 12
-        },
-        {
-            "MatchNo": 6,
-            "HomeTeam": "Swansea",
-            "AwayTeam": "West Brom",
-            "HomeWin": 43,
-            "Draw": 30,
-            "AwayWin": 27
-        },
-        {
-            "MatchNo": 7,
-            "HomeTeam": "Tottenham",
-            "AwayTeam": "Norwich",
-            "HomeWin": 64,
-            "Draw": 20,
-            "AwayWin": 16
-        },
-        {
-            "MatchNo": 8,
-            "HomeTeam": "Blackburn",
-            "AwayTeam": "Middlesbrough",
-            "HomeWin": 27,
-            "Draw": 29,
-            "AwayWin": 44
-        },
-        {
-            "MatchNo": 9,
-            "HomeTeam": "Derby",
-            "AwayTeam": "Fulham",
-            "HomeWin": 66,
-            "Draw": 18,
-            "AwayWin": 16
-        },
-        {
-            "MatchNo": 10,
-            "HomeTeam": "Hull",
-            "AwayTeam": "Burnley",
-            "HomeWin": 48,
-            "Draw": 28,
-            "AwayWin": 24
-        },
-        {
-            "MatchNo": 11,
-            "HomeTeam": "Ipswich",
-            "AwayTeam": "QPR",
-            "HomeWin": 44,
-            "Draw": 30,
-            "AwayWin": 26
-        },
-        {
-            "MatchNo": 12,
-            "HomeTeam": "Milton Keynes Dons",
-            "AwayTeam": "Cardiff",
-            "HomeWin": 34,
-            "Draw": 27,
-            "AwayWin": 39
-        },
-        {
-            "MatchNo": 13,
-            "HomeTeam": "Sheffield Weds",
-            "AwayTeam": "Birmingham",
-            "HomeWin": 50,
-            "Draw": 29,
-            "AwayWin": 21
+            "match":
+            [
+                {
+                    "Id": 1,
+                    "HomeTeam": "Aston Villa",
+                    "AwayTeam": "Bournemouth",
+                    "HomeWin": 27,
+                    "Draw": 25,
+                    "AwayWin": 48
+                },
+                {
+                    "Id": 2,
+                    "HomeTeam": "Crystal Palace",
+                    "AwayTeam": "Norwich",
+                    "HomeWin": 51,
+                    "Draw": 29,
+                    "AwayWin": 20
+                },
+                {
+                    "Id": 3,
+                    "HomeTeam": "Southampt",
+                    "AwayTeam": "Newcastle",
+                    "HomeWin": 72,
+                    "Draw": 15,
+                    "AwayWin": 13
+                },
+                {
+                    "Id": 4,
+                    "HomeTeam": "Swansea",
+                    "AwayTeam": "Chelsea",
+                    "HomeWin": 17,
+                    "Draw": 23,
+                    "AwayWin": 60
+                },
+                {
+                    "Id": 5,
+                    "HomeTeam": "Watford",
+                    "AwayTeam": "Everton",
+                    "HomeWin": 23,
+                    "Draw": 30,
+                    "AwayWin": 47
+                },
+                {
+                    "Id": 6,
+                    "HomeTeam": "Brist.C",
+                    "AwayTeam": "Sheffield Weds",
+                    "HomeWin": 23,
+                    "Draw": 26,
+                    "AwayWin": 51
+                },
+                {
+                    "Id": 7,
+                    "HomeTeam": "Fulham",
+                    "AwayTeam": "Cardiff",
+                    "HomeWin": 39,
+                    "Draw": 29,
+                    "AwayWin": 32
+                },
+                {
+                    "Id": 8,
+                    "HomeTeam": "Huddersf.",
+                    "AwayTeam": "Hull",
+                    "HomeWin": 22,
+                    "Draw": 25,
+                    "AwayWin": 53
+                },
+                {
+                    "Id": 9,
+                    "HomeTeam": "Middlesbrough",
+                    "AwayTeam": "Preston",
+                    "HomeWin": 80,
+                    "Draw": 13,
+                    "AwayWin": 7
+                },
+                {
+                    "Id": 10,
+                    "HomeTeam": "QPR",
+                    "AwayTeam": "Charlton",
+                    "HomeWin": 61,
+                    "Draw": 22,
+                    "AwayWin": 17
+                },
+                {
+                    "Id": 11,
+                    "HomeTeam": "Reading",
+                    "AwayTeam": "Birmingham",
+                    "HomeWin": 56,
+                    "Draw": 25,
+                    "AwayWin": 19
+                },
+                {
+                    "Id": 12,
+                    "HomeTeam": "Wolverh.",
+                    "AwayTeam": "Blackburn",
+                    "HomeWin": 53,
+                    "Draw": 27,
+                    "AwayWin": 20
+                },
+                {
+                    "Id": 13,
+                    "HomeTeam": "Häcken",
+                    "AwayTeam": "Norrköp",
+                    "HomeWin": 39,
+                    "Draw": 28,
+                    "AwayWin": 33
+                }
+            ]
         }
-    ]
+    }
+
+
